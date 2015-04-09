@@ -1,1 +1,1 @@
-http://i1281.photobucket.com/albums/a503/bishop108/Newspaper2_zpsnbjdvb9d.png
+![](http://i1281.photobucket.com/albums/a503/bishop108/Newspaper2_zpsnbjdvb9d.png)
